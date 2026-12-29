@@ -16,7 +16,7 @@ import api from "../services/api";
 const PHONE = "+91 8954176451";
 const EMAIL = "shubhvikatrading@gmail.com";
 const ADDRESS =
-  "Shop SS-70, Krishi Upaj Mandi Kukar Kheda, Sikar Road, Rajdhani Mandi Prangan, Jaipur, Rajasthan – 302013";
+  "2nd FLOOR 1285, GALI NO-11 SADARNALA ROAD Mandi Prangan, Delhi Sadar Bazar, North Delhi- 110006";
 const emptyForm = { name: "", email: "", phone: "", subject: "", message: "" };
 const inputClass =
   "mt-2 w-full rounded-lg border border-[#dce5d7] bg-[#f8faf6] px-4 py-3 text-base text-[#17251b] outline-none transition focus:border-[#497d31] focus:ring-2 focus:ring-[#497d31]/20";
